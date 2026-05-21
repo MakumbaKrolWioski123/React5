@@ -1,0 +1,26 @@
+1.Roznica miedzy name="Jan Kowalski" a name={"Jan Kowalski"} jest taka ze w klamrach są przekazywane propsy a w cudzysłowiu przekazujemy string w przypadku gdy age było by w cudzyslowiu przekazany bylby string a nie liczba która można przekazac tylko w klamrach.
+
+
+
+2.Dla **<Alert message="Zapisano zmiany" type="success" dismissible={true} />** 
+
+wyrenderowany zostanie alert z tekstem wiadomoscią Zapisano zmiany z className=succes 
+
+i wyświetlonym buttonem X
+
+
+
+Dla **<Alert message="Uwaga, błąd!" type="error" />** 
+
+wyrenderowany zostanie alert z tekstem wiadomoscią Uwaga błąd z className=error
+
+i bez wyświetlonego buttona X bo domyślnie false
+
+
+
+Dla **<Alert message="Wiadomość informacyjna" />** 
+
+wyrenderowany zostanie alert z tekstem wiadomoscią Wiadomosc informacyjna z className=info czyli domyslnym i bez wyświetlonego buttona X bo domyślnie false
+
+
+
