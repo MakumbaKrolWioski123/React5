@@ -2,7 +2,7 @@ function UserCard({ name, role, avatarUrl, isOnline=false }) {
 
  return ( 
 
- <div> 
+ <div> <br/>
   <h2>{name}</h2> 
   <p>Rola: {role}</p> 
   <img src={avatarUrl} alt={`${name}'s avatar`} /> 
